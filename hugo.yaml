@@ -7,20 +7,42 @@ hasCJKLanguage: true
 pagination:
   pagerSize: 10
 
+# 關鍵設定：必須輸出 JSON，站內搜尋才有索引資料可查
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
 caches:
   images:
     dir: ":cacheDir/images"
 
 params:
+  mainSections: ["posts"]
   defaultTheme: auto
   ShowReadingTime: true
+  ShowWordCount: true
   ShowPostNavLinks: true
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
   ShowToc: true
+  TocOpen: false
+
+  # 針對中文長文優化 Fuse.js 搜尋：關閉位置權重限制，避免文章後半段的關鍵字搜不到
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    ignoreLocation: true
+    threshold: 0.3
+    minMatchCharLength: 1
+    keys: ["title", "permalink", "summary", "content"]
+
+  # 首頁預設：Home-Info 模式（上方簡介卡片 + 下方最新文章列表）
   homeInfoParams:
     Title: "你好，我是Clarence"
-    Content: "notes of reading and others"
+    Content: "這裡填寫一句話專業定位或網站核心主題。"
+
   socialIcons:
     - name: github
       url: "https://github.com/clarencechiang0411"
@@ -29,12 +51,28 @@ params:
 
 menu:
   main:
-    - identifier: about
-      name: 關於我
-      url: /about/
-      weight: 10
     - identifier: posts
       name: 文章
       url: /posts/
+      weight: 10
+    - identifier: archives
+      name: 歸檔
+      url: /archives/
       weight: 20
+    - identifier: categories
+      name: 分類
+      url: /categories/
+      weight: 30
+    - identifier: tags
+      name: 標籤
+      url: /tags/
+      weight: 40
+    - identifier: search
+      name: 搜尋
+      url: /search/
+      weight: 50
+    - identifier: about
+      name: 關於我
+      url: /about/
+      weight: 60
 

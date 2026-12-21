@@ -1,5 +1,5 @@
 ---
-draft:
+draft: false
 title: 第二篇測試
 categories:
 date: 2026-12-21

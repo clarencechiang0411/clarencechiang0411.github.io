@@ -1,0 +1,40 @@
+baseURL: "https://clarencechiang0411.github.io/"
+locale: "zh-TW"
+title: "minuetto"
+theme: ["PaperMod"]
+hasCJKLanguage: true
+
+pagination:
+  pagerSize: 10
+
+caches:
+  images:
+    dir: ":cacheDir/images"
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  homeInfoParams:
+    Title: "你好，我是Clarence"
+    Content: "notes of reading and others"
+  socialIcons:
+    - name: github
+      url: "https://github.com/clarencechiang0411"
+    - name: email
+      url: "mailto:you@example.com"
+
+menu:
+  main:
+    - identifier: about
+      name: 關於我
+      url: /about/
+      weight: 10
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 20
+

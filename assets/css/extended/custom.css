@@ -1,0 +1,40 @@
+:root {
+  /* 內文版面寬度：預設 720px，760px 約為每行 36-40 個中文字，較適合長文閱讀 */
+  --main-width: 760px;
+}
+
+body {
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
+  line-height: 1.8;
+  letter-spacing: 0.03em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 內文段落與標題層次 */
+.post-content {
+  font-size: 17.5px;
+  line-height: 1.85;
+}
+
+.post-content p {
+  margin-bottom: 1.4em;
+}
+
+.post-content h2 {
+  margin-top: 2.2em;
+  margin-bottom: 0.8em;
+}
+
+.post-content h3 {
+  margin-top: 1.8em;
+  margin-bottom: 0.6em;
+}
+
+/* 還原程式碼區塊的等寬字體與字距，避免中文字距設定影響程式碼排版 */
+code,
+pre,
+.highlight code {
+  font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0;
+  line-height: 1.6;
+}

@@ -11,6 +11,6 @@ description: "用來驗證 PaperMod 版面與中文顯示的測試文章。"
 
 ## 區塊標題測試
 
-* 確認 `hasCJKLanguage` 能正確計算中文字數與閱讀時間!!!
+* 確認 `hasCJKLanguage` 能正確計算中文字數與閱讀時間
 * 確認文章目錄（TOC）與標籤分類顯示正常
 * 確認行內指令如 `hugo version` 的樣式清晰
